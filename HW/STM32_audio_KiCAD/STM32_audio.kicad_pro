@@ -583,7 +583,7 @@
       "netlist": "",
       "plot": "gerber/",
       "specctra_dsn": "STM32_audio.dsn",
-      "step": "",
+      "step": "../../../../../../STM32_audio_top_plexi.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
