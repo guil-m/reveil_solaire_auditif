@@ -13,7 +13,7 @@
 ../Core/Src/wav_player.c:446:12:fill_half	3
 ../Core/Src/wav_player.c:466:12:audio_set_rate	15
 ../Core/Src/wav_player.c:533:12:card_present	1
-../Core/Src/wav_player.c:549:13:wait_card	4
+../Core/Src/wav_player.c:549:13:wait_card	1
 ../Core/Src/wav_player.c:589:12:play_file	23
 ../Core/Src/wav_player.c:703:12:has_wav_ext	9
 ../Core/Src/wav_player.c:721:13:blink	2
