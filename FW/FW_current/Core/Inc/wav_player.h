@@ -53,7 +53,7 @@ extern "C" {
 /** 1 = utilise la broche de détection de carte DSIO_DET (PA15). Si le label
  *  DSIO_DET_Pin n'existe pas dans main.h, la détection est désactivée. */
 #ifndef WAV_USE_CARD_DETECT
-#define WAV_USE_CARD_DETECT   0
+#define WAV_USE_CARD_DETECT   1
 #endif
 
 /** Niveau logique de DSIO_DET quand une carte est insérée (GPIO_PIN_RESET = 0
